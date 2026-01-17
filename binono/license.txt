@@ -1,0 +1,11 @@
+Model Information:
+* title:	Dinosaur GameJam Assets
+* source:	https://sketchfab.com/3d-models/dinosaur-gamejam-assets-419fe32788ce41d3970ed393951d60fe
+* author:	Hackers (https://sketchfab.com/26hackers)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Dinosaur GameJam Assets" (https://sketchfab.com/3d-models/dinosaur-gamejam-assets-419fe32788ce41d3970ed393951d60fe) by Hackers (https://sketchfab.com/26hackers) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
